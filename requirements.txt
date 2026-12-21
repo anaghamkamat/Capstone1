@@ -1,0 +1,2 @@
+# Python requirements for the trainer-provided ShopNest application.
+# Keep the exact packages and pinned versions from the trainer's application README.

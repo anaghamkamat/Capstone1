@@ -1,0 +1,8 @@
+aws_region      = "eu-west-2"
+allowed_cidr    = "203.0.113.10/32"
+owner           = "YOUR_LEARNER_ID"
+expiry          = "2027-01-31"
+environment     = "Lab"
+container_image = "YOUR_EXISTING_IMAGE_URI"
+app_port        = 8080
+desired_count   = 2
